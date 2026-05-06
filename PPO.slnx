@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PPO.Api/PPO.Api.csproj" />
+  <Project Path="PPO.Core/PPO.Core.csproj" />
+  <Project Path="PPO.Infrastructure/PPO.Infrastructure.csproj" />
+</Solution>

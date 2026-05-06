@@ -1,0 +1,17 @@
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/bin/Debug/net10.0/PPO.Infrastructure.deps.json
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/bin/Debug/net10.0/PPO.Infrastructure.runtimeconfig.json
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/bin/Debug/net10.0/PPO.Infrastructure.dll
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/bin/Debug/net10.0/PPO.Infrastructure.pdb
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/bin/Debug/net10.0/PPO.Core.dll
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/bin/Debug/net10.0/PPO.Core.pdb
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/obj/Debug/net10.0/PPO.Infrastructure.csproj.AssemblyReference.cache
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/obj/Debug/net10.0/PPO.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/obj/Debug/net10.0/PPO.Infrastructure.AssemblyInfoInputs.cache
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/obj/Debug/net10.0/PPO.Infrastructure.AssemblyInfo.cs
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/obj/Debug/net10.0/PPO.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/obj/Debug/net10.0/PPO.Infr.E09D9096.Up2Date
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/obj/Debug/net10.0/PPO.Infrastructure.dll
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/obj/Debug/net10.0/refint/PPO.Infrastructure.dll
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/obj/Debug/net10.0/PPO.Infrastructure.pdb
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/obj/Debug/net10.0/PPO.Infrastructure.genruntimeconfig.cache
+/Users/fero/Coding/Pensiunan/PPO.Infrastructure/obj/Debug/net10.0/ref/PPO.Infrastructure.dll
